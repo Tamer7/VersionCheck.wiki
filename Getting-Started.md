@@ -26,7 +26,11 @@ password = Safe.password
 
 # Demo
 
-> Once the application is loaded, input your email address and you should be set to start receiving updates whenever you run the application
+* Once the application is loaded, input your email address and you should be set to start receiving updates whenever you run the application
 
-![](https://github.com/Tamer7/VersionCheck/blob/master/Images/emailsubscribe.png)
+  ![](https://github.com/Tamer7/VersionCheck/blob/master/Images/emailsubscribe.png)
 
+
+* Check your email, and you should receive something similar to the picture below 
+
+  ![](https://github.com/Tamer7/VersionCheck/blob/master/Images/emailnot.png)
