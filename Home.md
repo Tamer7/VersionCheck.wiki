@@ -1,5 +1,3 @@
-# **Home**
-
 
 # What is App-To-Date?
 
