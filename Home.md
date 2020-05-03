@@ -3,7 +3,7 @@
 
 App-to-Date is a desktop GUI (Graphical User Interface)that acts as an update tool checker, it checks the web for the latest versions of 3 technology stack, namely (**Python, Selenium, Google Chrome**). 
 
-## History of App-To-Date
+# History of App-To-Date
 
 App-To-Date started development in early February of 2020, there were 4 developers working on the application. App-To-Date is still currently being maintained and improved on.
 
