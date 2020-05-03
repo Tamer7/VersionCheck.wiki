@@ -1,6 +1,6 @@
 # Flow Charts
 
-The following below are flowcharts that briefly explains the process of each functionality in the App-To-Date application
+The following below are flowcharts that briefly explains the process of each functionality in the App2Date application
 
 ## Latest Version Flow Chart
 The flowchart below shows the process of how the latest version is determined. Using selenium, data is being collected about the latest version of (Python, Selenium and Chrome). They are all stored in a unique variable.
