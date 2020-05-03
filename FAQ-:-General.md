@@ -2,7 +2,7 @@
 
 Naming things is hard.
 
-We wanted a name that would keep the theme of resilience, defense and fault tolerance while being short, easy to say and not already taken. We considered many words - synonyms, adjectives, animals - and mashups of them all, and App-To-Date came out on top.
+We wanted a name that would keep the theme of resilience, defense and fault tolerance while being short, easy to say and not already taken. We considered many words - synonyms, adjectives, animals - and mashups of them all, and App2Date came out on top.
 
 
 ## If I have multiple emails registered, will I receive emails on all of them?
@@ -10,7 +10,7 @@ We wanted a name that would keep the theme of resilience, defense and fault tole
 Yes, if you have multiple emails subscribed to the application, our technology sends email to all subscribed email based on the device of the user.
 
 
-## Does App-To-Date update applications that require updates?
+## Does App2Date update applications that require updates?
 
 No, unfortunately, the application does not support the idea of updating applications, we want to keep the application simple and leave the user with the decision of updating outdated applications.
 
