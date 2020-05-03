@@ -21,3 +21,10 @@ The flowchart below shows the process of the unsubscribe button. Once the input 
 ![](https://github.com/Tamer7/VersionCheck/blob/master/Images/Flowchart/unsubscribeFlow.png)
 
 
+
+# Epic User case
+The epic case below shows the features the user can do with the application, the user can subscribe for recent updates, unsubscribe for updates and also leave feedback to our website.
+
+![](https://github.com/Tamer7/VersionCheck/blob/master/Images/Flowchart/epiccase.png)
+
+
